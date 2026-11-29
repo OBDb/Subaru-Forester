@@ -1,6 +1,12 @@
 command_id: 753.75B.221022|t=64,fc=1
 test_cases:
 - expected_values:
+    FORESTER_TP_FL: null
+    FORESTER_TP_FR: null
+    FORESTER_TP_RL: null
+    FORESTER_TP_RR: null
+  response: 75B0762102200000000
+- expected_values:
     FORESTER_TP_RR: 29.6
   response: 75B0762102200009400
 - expected_values:
