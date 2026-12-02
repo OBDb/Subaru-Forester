@@ -1,8 +1,8 @@
 command_id: 7A2.7AA.221321
 test_cases:
 - expected_values:
-    FORESTER_BAT_TERMINAL_VOLTAGE: 11.743
-  response: 7AA056213212DDF
+    FORESTER_BAT_TERMINAL_VOLTAGE: 10.287
+  response: 7AA05621321282F
 - expected_values:
     FORESTER_BAT_TERMINAL_VOLTAGE: 12.287
   response: 7AA056213212FFF
