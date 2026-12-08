@@ -533,7 +533,7 @@
   "signals": [
     {"id": "FORESTER_CLUTCH_PRESSED", "path": "Control", "fmt": { "len": 8, "max": 100, "div": 2.55, "unit": "percent" }, "name": "Clutch pedal position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1233"}, "freq": 0.25,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1233"}, "freq": 0.25, "dbgfilter": { "to": 2015, "years": [2017, 2019, 2020, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "FORESTER_BRAKE_PRESSED", "path": "Control", "fmt": { "len": 8, "max": 100, "div": 2.55, "unit": "percent" }, "name": "Brake pedal position"}
   ]},
