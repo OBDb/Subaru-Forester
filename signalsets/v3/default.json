@@ -7,7 +7,7 @@
     { "hdr": "7E7", "type": "hybridControl" }
   ],
   "commands": [
-{ "hdr": "746", "cmd": {"22": "1032"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2017], "from": 2019 },
+{ "hdr": "746", "cmd": {"22": "1032"}, "freq": 1, "filter": { "to": 2018, "from": 2027 }, "dbgfilter": { "to": 2014, "years": [2017] },
   "signals": [
     {"id": "FORESTER_STEER_ANGLE_746", "path": "Control", "fmt": { "len": 8, "max": 635, "min": -640, "mul": 5, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle, v2"}
   ]},
@@ -325,7 +325,7 @@
   "signals": [
     {"id": "FORESTER_BRAKE_SWITCH", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake switch"}
   ]},
-{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "1234"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017, 2019, 2020, 2021, 2022], "from": 2024 },
+{ "hdr": "7A2", "rax": "7AA", "cmd": {"22": "1234"}, "freq": 1, "filter": { "to": 2024, "from": 2027 }, "dbgfilter": { "to": 2015, "years": [2017, 2019, 2020, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "FORESTER_CC_MAIN_TOGGLE_SWITCH", "path": "Cruise control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cruise control main toggle switch"}
   ]},
