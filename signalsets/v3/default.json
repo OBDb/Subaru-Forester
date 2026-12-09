@@ -715,7 +715,7 @@
   ]},
 { "hdr": "7E7", "rax": "7EF", "cmd": {"22": "1077"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
-    {"id": "FORESTER_12V_ENGINE_RESTART_BAT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 127.5, "div": 255, "unit": "percent" }, "name": "12V engine restart battery soc"}
+    {"id": "FORESTER_12V_ENGINE_RESTART_BAT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 127.5, "div": 255, "unit": "percent" }, "name": "12V engine restart battery soc", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "7E7", "rax": "7EF", "cmd": {"22": "1079"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
