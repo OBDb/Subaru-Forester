@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221290
+test_cases:
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: -19
+  response: 7E8046212901F
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: -18
+  response: '7E80462129020'
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: -16
+  response: '7E80462129022'
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: -12
+  response: '7E80462129026'
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: -10
+  response: '7E80462129028'
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: -7
+  response: 7E8046212902B
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: -6
+  response: 7E8046212902C
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: -5
+  response: 7E8046212902D
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: -4
+  response: 7E8046212902E
+- expected_values:
+    FORESTER_INT_VVT_ADVANCE_TGT_ANG: 0
+  response: '7E80462129032'

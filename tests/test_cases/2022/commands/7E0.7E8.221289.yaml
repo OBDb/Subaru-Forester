@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221289
+test_cases:
+- expected_values:
+    FORESTER_IDLE_MAF: 4.74
+  response: 7E80562128901DA
+- expected_values:
+    FORESTER_IDLE_MAF: 5.1
+  response: 7E80562128901FE
+- expected_values:
+    FORESTER_IDLE_MAF: 5.14
+  response: '7E8056212890202'
+- expected_values:
+    FORESTER_IDLE_MAF: 7.74
+  response: '7E8056212890306'
