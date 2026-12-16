@@ -19,11 +19,11 @@ test_cases:
     FORESTER_TP_RR: 27
   response: 75B07621022898A8786
 - expected_values:
-    FORESTER_TP_FL: 38.2
-    FORESTER_TP_FR: 37.8
-    FORESTER_TP_RL: 37.4
+    FORESTER_TP_FL: 36.8
+    FORESTER_TP_FR: 38
+    FORESTER_TP_RL: 36.6
     FORESTER_TP_RR: 36.8
-  response: 75B07621022BFBDB8BB
+  response: 75B07621022B8BEB8B7
 - expected_values:
     FORESTER_TP_FL: 38.6
     FORESTER_TP_FR: 37.6
