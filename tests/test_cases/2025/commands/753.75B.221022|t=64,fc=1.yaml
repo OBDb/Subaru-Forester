@@ -7,23 +7,23 @@ test_cases:
     FORESTER_TP_RR: 35.4
   response: "221022\n75B 07 62 10 22 B2 B7 B1 AF "
 - expected_values:
-    FORESTER_TP_FL: 26.6
+    FORESTER_TP_FL: 26.2
+    FORESTER_TP_FR: 27.8
+    FORESTER_TP_RL: 27.4
+    FORESTER_TP_RR: 28.2
+  response: 75B07621022838B8D89
+- expected_values:
+    FORESTER_TP_FL: 26.4
     FORESTER_TP_FR: 28.2
-    FORESTER_TP_RL: 28.2
-    FORESTER_TP_RR: 27.4
-  response: 75B07621022858D898D
+    FORESTER_TP_RL: 27.8
+    FORESTER_TP_RR: 27
+  response: 75B07621022848D878B
 - expected_values:
     FORESTER_TP_FL: 27.6
     FORESTER_TP_FR: 28.4
     FORESTER_TP_RL: 27.2
     FORESTER_TP_RR: 27.8
   response: 75B076210228A8E8B88
-- expected_values:
-    FORESTER_TP_FL: 27.8
-    FORESTER_TP_FR: 28
-    FORESTER_TP_RL: 27.4
-    FORESTER_TP_RR: 27.6
-  response: 75B076210228B8C8A89
 - expected_values:
     FORESTER_TP_FL: 46.4
     FORESTER_TP_FR: 43.6
