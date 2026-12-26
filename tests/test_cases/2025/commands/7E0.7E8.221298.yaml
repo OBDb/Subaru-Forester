@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221298
+test_cases:
+- expected_values:
+    FORESTER_TRANS_TURBINE_SPD: 681
+  response: 7E80562129802A9
+- expected_values:
+    FORESTER_TRANS_TURBINE_SPD: 707
+  response: 7E80562129802C3

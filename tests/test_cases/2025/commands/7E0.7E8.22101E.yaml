@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.22101E
+test_cases:
+- expected_values:
+    FORESTER_TRIP_CNT: 1406
+  response: |-
+    7E8100962101E057E00
+    7E82100083D00000000

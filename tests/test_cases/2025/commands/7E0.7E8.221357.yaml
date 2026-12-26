@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221357
+test_cases:
+- expected_values:
+    FORESTER_DIRECT_FUEL_INJ_TIME_1: 2.256
+  response: '7E8056213570234'
+- expected_values:
+    FORESTER_DIRECT_FUEL_INJ_TIME_1: 2.34
+  response: '7E8056213570249'

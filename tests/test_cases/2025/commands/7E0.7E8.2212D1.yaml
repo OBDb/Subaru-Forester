@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2212D1
+test_cases:
+- expected_values:
+    FORESTER_AMBIENT_T_CTRL: -4
+  response: 7E8046212D148
