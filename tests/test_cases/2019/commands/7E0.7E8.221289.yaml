@@ -10,5 +10,5 @@ test_cases:
     FORESTER_IDLE_MAF: 5.17
   response: '7E8056212890205'
 - expected_values:
-    FORESTER_IDLE_MAF: 7.83
-  response: 7E805621289030F
+    FORESTER_IDLE_MAF: 11.2
+  response: '7E8056212890460'

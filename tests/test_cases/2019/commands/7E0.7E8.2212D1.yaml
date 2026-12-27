@@ -10,5 +10,8 @@ test_cases:
     FORESTER_AMBIENT_T_CTRL: 5.5
   response: 7E8046212D15B
 - expected_values:
+    FORESTER_AMBIENT_T_CTRL: 6
+  response: 7E8046212D15C
+- expected_values:
     FORESTER_AMBIENT_T_CTRL: 87
   response: 7E8046212D1FE

@@ -10,3 +10,8 @@ test_cases:
   response: |-
     7E8100962101E247F00
     7E82100013700000000
+- expected_values:
+    FORESTER_TRIP_CNT: 9344
+  response: |-
+    7E8100962101E248000
+    7E82100020700000000
