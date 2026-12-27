@@ -4,6 +4,9 @@ test_cases:
     FORESTER_THROTTLE_MOTOR_V: 0.24
   response: '7E80462127503'
 - expected_values:
+    FORESTER_THROTTLE_MOTOR_V: 0.32
+  response: '7E80462127504'
+- expected_values:
     FORESTER_THROTTLE_MOTOR_V: 12.88
   response: 7E804621275A1
 - expected_values:
