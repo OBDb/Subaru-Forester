@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2210B0
+test_cases:
+- expected_values:
+    FORESTER_TUMBLE_GEN_VLV_POS_SENS: 1.1
+  response: 7E8046210B037
+- expected_values:
+    FORESTER_TUMBLE_GEN_VLV_POS_SENS: 1.12
+  response: 7E8046210B038
+- expected_values:
+    FORESTER_TUMBLE_GEN_VLV_POS_SENS: 1.2
+  response: 7E8046210B03C
+- expected_values:
+    FORESTER_TUMBLE_GEN_VLV_POS_SENS: 1.22
+  response: 7E8046210B03D
+- expected_values:
+    FORESTER_TUMBLE_GEN_VLV_POS_SENS: 2.16
+  response: 7E8046210B06C
+- expected_values:
+    FORESTER_TUMBLE_GEN_VLV_POS_SENS: 3.88
+  response: 7E8046210B0C2
+- expected_values:
+    FORESTER_TUMBLE_GEN_VLV_POS_SENS: 3.9
+  response: 7E8046210B0C3

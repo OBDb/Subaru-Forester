@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2212CE
+test_cases:
+- expected_values:
+    FORESTER_AMBIENT_T_SENS_SIG: 4.5
+  response: 7E8046212CE59
+- expected_values:
+    FORESTER_AMBIENT_T_SENS_SIG: 5
+  response: 7E8046212CE5A
+- expected_values:
+    FORESTER_AMBIENT_T_SENS_SIG: 5.5
+  response: 7E8046212CE5B
+- expected_values:
+    FORESTER_AMBIENT_T_SENS_SIG: 6
+  response: 7E8046212CE5C
