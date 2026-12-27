@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     FORESTER_AMBIENT_T_SENS_SIG: 6
   response: 7E8046212CE5C
+- expected_values:
+    FORESTER_AMBIENT_T_SENS_SIG: 6.5
+  response: 7E8046212CE5D
