@@ -1,6 +1,9 @@
 command_id: 7E0.013C
 test_cases:
 - expected_values:
+    CATEMP11: 332.2
+  response: 7E804413C0E8A
+- expected_values:
     CATEMP11: 393.8
   response: 7E804413C10F2
 - expected_values:
