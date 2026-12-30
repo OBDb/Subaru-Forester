@@ -7,5 +7,5 @@ test_cases:
     CLR_TIME: 10265
   response: 7E804414E2819
 - expected_values:
-    CLR_TIME: 18589
-  response: 7E804414E489D
+    CLR_TIME: 21964
+  response: 7E804414E55CC
